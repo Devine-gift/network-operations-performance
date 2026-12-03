@@ -84,6 +84,6 @@ This project demonstrates practical application of data analytics concepts, incl
 - Dashboard development and reporting
 
 ## Author
-
-Aspiring Data Analyst with a background in Software Engineering and practical experience in Network Operations and service performance reporting.
+Ejang Devine Gift
+Aspiring Data Analyst with a bachelor in Software Engineering and practical experience in Network Operations and service performance reporting.
 
